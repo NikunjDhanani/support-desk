@@ -1,0 +1,29 @@
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.5 Inter,system-ui,sans-serif;background:#f6f7fb;color:#151821}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;border:1px solid #d9dce6;background:#fff;border-radius:8px;padding:7px 14px}
+button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid #7b93ff;outline-offset:1px}
+.app{display:grid;grid-template-columns:220px minmax(0,1fr) 380px;height:100vh}
+aside{background:#111527;color:#eef0fa;padding:24px 16px;overflow:auto}
+h1{font-size:20px;margin:0}.demo{margin:2px 0 24px;font-size:13px;color:#aab2d5}
+nav button{display:flex;justify-content:space-between;width:100%;background:none;border:0;color:inherit;margin-bottom:4px}
+nav button[aria-pressed=true]{background:#3450d6}
+dl{display:grid;grid-template-columns:auto 1fr;gap:8px 12px;margin-top:32px;font-size:13px;color:#aab2d5}dd{margin:0}
+kbd{border:1px solid #454d72;border-radius:4px;padding:0 6px}
+main{display:flex;flex-direction:column;min-height:0;border-right:1px solid #e1e3ec;background:#fff}
+.bar{display:flex;gap:16px;align-items:center;padding:16px}
+.bar input[type=search]{flex:1;min-width:0;border:1px solid #d9dce6;border-radius:8px;padding:9px 12px}
+.summary{display:flex;justify-content:space-between;align-items:center;margin:0;padding:0 16px 10px;color:#5b6072;font-size:13px;border-bottom:1px solid #e1e3ec}
+.list{flex:1;overflow:auto;min-height:0}
+.row{display:flex;align-items:center;gap:12px;height:100%;padding:0 16px;border-bottom:1px solid #eef0f5}
+.row.active{background:#eef1ff;box-shadow:inset 3px 0 #3450d6}
+.row button{flex:1;min-width:0;text-align:left;background:none;border:0;padding:6px 0;display:flex;flex-direction:column}
+.row strong,.row button span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row button span,.meta{color:#5b6072;font-size:13px}
+em{font-style:normal;font-size:12px;border-radius:99px;padding:2px 10px;background:#eceef3}
+em.urgent{background:#fde3e3;color:#99161c}em.high{background:#fdeccf;color:#7a4a00}
+section{padding:28px;overflow:auto}h2{font-size:24px;line-height:1.25;margin:4px 0 8px}
+blockquote{margin:24px 0;padding:18px;background:#fff;border:1px solid #e1e3ec;border-radius:12px}
+.actions{display:flex;flex-wrap:wrap;gap:8px}.primary{background:#3450d6;border-color:#3450d6;color:#fff}
+@media (max-width:900px){.app{grid-template-columns:1fr;height:auto}main{height:70vh}dl{display:none}}
